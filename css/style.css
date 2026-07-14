@@ -1,0 +1,1202 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+}
+
+/* Page */
+.form-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+/* Container */
+.form-container {
+    background: #fff;
+    padding: 30px;
+    width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Title */
+h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* Form groups */
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Row */
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row .form-group {
+    flex: 1;
+}
+
+/* Inputs */
+input, select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    margin-top: 5px;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+/* Button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #007BFF;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .form-container {
+        width: 100%;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+}
+/* HEADER */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e293b;
+    padding: 15px 30px;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 140px;
+}
+
+.logo span {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* NAVBAR */
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: #38bdf8;
+}
+
+.logout {
+    color: #f87171;
+}
+
+/* FOOTER */
+.main-footer {
+    text-align: center;
+    background: #1e293b;
+    color: white;
+    padding: 15px;
+    margin-top: 40px;
+}
+/* Permet de gérer toute la hauteur écran */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+/* Structure principale */
+body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Le contenu prend tout l’espace disponible */
+main {
+    flex: 1;
+}
+.dashboard {
+    padding: 30px;
+}
+
+/* Cartes stats */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.big-number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #007BFF;
+}
+
+/* Actions */
+.actions-grid {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+/* Tables */
+.table-section {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+ttable {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center; /* 🔥 aligne tout */
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center; /* 🔥 force alignement */
+}
+
+th {
+    background: #f1f5f9;
+    font-weight: bold;
+}
+
+/* Hover effet */
+tr:hover {
+    background: #f9fafb;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+/* Profile */
+.profile-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+/* GRID EMPLOI DU TEMPS */
+.schedule {
+    display: grid;
+    grid-template-columns: 120px repeat(5, 1fr);
+    gap: 5px;
+    margin-top: 20px;
+}
+
+/* Jours */
+.day {
+    background: #1e293b;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Heures */
+.time {
+    background: #e2e8f0;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* Cases normales */
+.schedule div {
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Cours */
+.course {
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Couleurs par module */
+.reseaux { background: #3b82f6; }
+.web { background: #10b981; }
+.bdd { background: #f59e0b; }
+.poo { background: #8b5cf6; }
+.prob { background: #ef4444; }
+.anglais { background: #06b6d4; }
+.francais { background: #84cc16; }
+/* Pause */
+.break {
+    grid-column: span 5;
+    background: #cbd5f5;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+/* nouvelles matières */
+.aide { background: #f97316; }
+.systeme { background: #14b8a6; }
+.stats-section {
+    margin-bottom: 20px;
+}
+
+.stats-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.stat-card {
+    background: #eef2ff;
+    padding: 15px;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.stat-card h4 {
+    margin-bottom: 10px;
+}
+
+.big-number {
+    font-size: 2em;
+    font-weight: bold;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #1e293b;
+    color: white;
+}
+
+.btn.small {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.delete {
+    background: #dc2626;
+    color: white;
+}
+/* ==========================================================================
+   5. FORMULAIRES ET BOUTONS
+   ========================================================================== */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid var(--bordure);
+    font-size: 15px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--bleu-clair);
+}
+
+.btn {
+    padding: 12px;
+    width: 100%;
+    background: var(--bleu-clair); /* Fond Bleu Roi */
+    color: var(--blanc);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--bleu-principal); /* Bleu Marine au survol */
+}
+
+/* Variante de bouton (Optionnel, pour diffÃ©rencier l'enregistrement et la sÃ©curitÃ©) */
+.btn-secondary {
+    background-color: var(--bleu-principal);
+}
+.btn-secondary:hover {
+    background-color: var(--accent-color); /* Devient orange au survol */
+}
+
+/* ==========================================================================
+   6. RESPONSIVE DESIGN
+   ========================================================================== */
+@media(max-width: 768px) {
+    .profile-content {
+        flex-direction: column;
+    }
+    .profile-left {
+        margin-bottom: 10px;
+    }
+}
+/* ==========================================================================
+   1. VARIABLES & RESET
+   ========================================================================== */
+:root {
+    --bleu-principal: #003366;
+    --bleu-clair: #00509e;
+    --fond-gris: #f4f7f6;
+    --fond-auth: #e9f0f5;
+    --texte-sombre: #333333;
+    --blanc: #ffffff;
+    --bordure: #dddddd;
+    --accent-color: #ff9900;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--fond-gris);
+    color: var(--texte-sombre);
+}
+
+/* ==========================================================================
+   2. PAGES DE CONNEXION & INSCRIPTION (Split Layout)
+   ========================================================================== */
+.page-connexion {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--fond-auth); 
+    padding: 20px;
+    gap: 20px;
+}
+
+.login-wrapper {
+    display: flex; 
+    background-color: var(--blanc);
+    width: 100%;
+    max-width: 900px; 
+    border-radius: 12px;
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.08); 
+    overflow: hidden;
+}
+
+/* --- PARTIE GAUCHE --- */
+.login-info {
+    flex: 1; 
+    background-color: var(--bleu-principal);
+    color: var(--blanc);
+    padding: 50px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-info h2 {
+    font-size: 30px; 
+    margin-bottom: 15px;
+}
+
+.intro-text {
+    font-size: 16px;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.features-list p {
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.features-list strong {
+    color: var(--accent-color); 
+    margin-right: 10px;
+}
+
+/* --- PARTIE DROITE (Formulaire) --- */
+.login-form-container {
+    flex: 1; 
+    padding: 40px 50px; 
+    background-color: var(--blanc);
+}
+
+.login-header {
+    margin-bottom: 25px; 
+}
+
+.login-header h2 {
+    color: var(--bleu-principal);
+    font-size: 26px;
+}
+
+/* --- CHAMPS DU FORMULAIRE --- */
+.form-group {
+    margin-bottom: 18px; /* Espacement rÃ©duit pour accueillir le nouveau champ CNI */
+}
+
+.form-group label {
+    display: block; 
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 13px;
+    color: #555;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    border: 1px solid var(--bordure);
+    border-radius: 4px;
+    background-color: var(--blanc);
+}
+
+.form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: var(--bleu-clair); 
+}
+
+/* Boutons et footer */
+.btn-block {
+    width: 100%;
+    padding: 12px; 
+    background-color: var(--bleu-clair);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.login-footer a {
+    color: var(--bleu-principal);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.page-footer-help {
+    text-align: center;
+    color: #666;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .login-wrapper { flex-direction: column; }
+    .login-info, .login-form-container { padding: 30px 20px; }
+}
+/* ==========================================================================
+   1. VARIABLES GLOBALES (Couleurs de l'UniversitÃ© Mundiapolis)
+   ========================================================================== */
+:root {
+    --bleu-principal: #003366; /* Bleu Marine - Couleur principale */
+    --bleu-clair: #00509e;     /* Bleu Roi - Pour les boutons et liens */
+    --fond-gris: #f4f7f6;      /* Fond gris trÃ¨s clair pour les pages internes */
+    --fond-auth: #e9f0f5;      /* Fond bleu-gris glacÃ© pour les pages de connexion/inscription */
+    --texte-sombre: #333333;
+    --blanc: #ffffff;
+    --bordure: #dddddd;
+    --accent-color: #ff9900;   /* Orange pour les coches (âœ“) et Ã©lÃ©ments importants */
+}
+
+/* ==========================================================================
+   2. RÃ‰INITIALISATION (RESET)
+   Pour s'assurer que le site s'affiche de la mÃªme faÃ§on sur Chrome, Safari, etc.
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--fond-gris);
+    color: var(--texte-sombre);
+}
+
+/* ==========================================================================
+   3. BARRE DE NAVIGATION (HEADER) - Pages internes
+   ========================================================================== */
+header {
+    background-color: var(--bleu-principal);
+    padding: 15px 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* Ombre sous le menu */
+}
+
+nav {
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto; 
+}
+
+.liens-menu a {
+    color: var(--blanc);
+    text-decoration: none; 
+    margin-right: 20px;
+    font-weight: bold;
+    transition: color 0.3s ease; /* Animation fluide au survol */
+}
+
+.liens-menu a:hover {
+    color: var(--accent-color); 
+}
+
+/* ==========================================================================
+   4. BOUTONS
+   ========================================================================== */
+.btn {
+    background-color: var(--bleu-clair);
+    color: var(--blanc);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+    transition: background-color 0.3s ease; 
+}
+
+.btn:hover {
+    background-color: var(--bleu-principal);
+}
+
+/* ==========================================================================
+   5. PAGE DE CONNEXION & INSCRIPTION (Design "Split Layout")
+   ========================================================================== */
+
+/* Centre tout au milieu de l'Ã©cran */
+.page-connexion {
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: var(--fond-auth); 
+    margin: 0;
+    padding: 20px;
+    gap: 30px; /* Espace entre la carte blanche et le texte "Besoin d'aide" en bas */
+}
+
+/* La carte blanche principale qui contient les deux moitiÃ©s */
+.login-wrapper {
+    display: flex; /* Active Flexbox pour mettre la gauche et la droite cÃ´te Ã  cÃ´te */
+    background-color: var(--blanc);
+    width: 100%;
+    max-width: 900px; 
+    border-radius: 12px;
+    box-shadow: 0px 15px 35px rgba(0, 0, 0, 0.08); 
+    overflow: hidden; /* Coupe les angles pour garder l'arrondi */
+}
+
+/* --- PARTIE GAUCHE (Bleue avec le texte) --- */
+.login-info {
+    flex: 1; /* Prend 50% de la largeur */
+    background-color: var(--bleu-principal);
+    color: var(--blanc);
+    padding: 60px 50px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-info h2 {
+    color: var(--blanc);
+    font-size: 32px; 
+    margin-bottom: 15px;
+    letter-spacing: 1px; 
+}
+
+.intro-text {
+    font-size: 17px;
+    margin-bottom: 40px; 
+    opacity: 0.9;
+    line-height: 1.6; 
+}
+
+.features-list p {
+    margin-bottom: 20px; 
+    font-size: 16px;
+}
+
+/* Les coches (âœ“) ou les numÃ©ros (1, 2) en orange */
+.features-list strong {
+    color: var(--accent-color); 
+    margin-right: 12px;
+    font-size: 18px;
+}
+
+/* --- PARTIE DROITE (Blanche avec le formulaire) --- */
+.login-form-container {
+    flex: 1; /* Prend les autres 50% de la largeur */
+    padding: 60px 50px; 
+    background-color: var(--blanc);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-header {
+    margin-bottom: 40px; 
+}
+
+.login-header h2 {
+    color: var(--bleu-principal);
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.login-header p {
+    color: #666;
+    font-size: 15px;
+}
+
+/* --- DESIGN DES CHAMPS DU FORMULAIRE --- */
+.form-group {
+    margin-bottom: 25px; 
+}
+
+.form-group label {
+    display: block; 
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    color: var(--texte-sombre);
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 15px;
+    border: 1px solid var(--bordure);
+    border-radius: 4px;
+    background-color: var(--blanc);
+    transition: border-color 0.3s ease;
+}
+
+/* Effet visuel quand on clique dans un champ pour Ã©crire */
+.form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: var(--bleu-clair); 
+}
+
+/* Ligne avec "Se souvenir de moi" et "Mot de passe oubliÃ©" */
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px; 
+    font-size: 14px;
+}
+
+.forgot-password {
+    color: var(--bleu-clair);
+    text-decoration: none;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+.btn-block {
+    width: 100%;
+    padding: 14px; 
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.login-footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 15px;
+}
+
+.login-footer a {
+    color: var(--bleu-principal);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* --- LE PIED DE PAGE TOUT EN BAS (Support Informatique) --- */
+.page-footer-help {
+    text-align: center;
+    color: #555555;
+    font-size: 14px;
+}
+
+.page-footer-help a {
+    color: var(--bleu-principal);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.page-footer-help a:hover {
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   6. RESPONSIVE DESIGN (Adaptation pour tablettes et tÃ©lÃ©phones)
+   ========================================================================== */
+@media (max-width: 768px) {
+    /* Sur les tÃ©lÃ©phones, on empile le bloc bleu et le bloc blanc l'un sur l'autre */
+    .login-wrapper {
+        flex-direction: column; 
+    }
+    
+    .login-info, .login-form-container {
+        padding: 40px 25px; /* On rÃ©duit un peu les marges pour que Ã§a rentre bien sur l'Ã©cran */
+    }
+}
+/* ==========================================================================
+   1. VARIABLES GLOBALES (Couleurs officielles)
+   ========================================================================== */
+:root {
+    --bleu-principal: #003366; /* Bleu Marine - En-tÃªtes, textes forts */
+    --bleu-clair: #00509e;     /* Bleu Roi - Boutons, bordures */
+    --fond-gris: #f4f7f6;      /* Fond global */
+    --texte-sombre: #333333;
+    --blanc: #ffffff;
+    --bordure: #dddddd;
+    --accent-color: #ff9900;   /* Orange Mundiapolis */
+}
+
+/* ==========================================================================
+   2. RESET ET BASE
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: var(--fond-gris);
+    color: var(--texte-sombre);
+}
+
+/* ==========================================================================
+   3. HEADER
+   ========================================================================== */
+header {
+    text-align: center;
+    padding: 25px 20px;
+    background: var(--bleu-principal); /* Utilisation du Bleu Marine */
+    color: var(--blanc);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* ==========================================================================
+   4. LAYOUT PRINCIPAL
+   ========================================================================== */
+.profile-content {
+    display: flex;
+    max-width: 950px;
+    margin: 40px auto;
+    gap: 30px;
+    padding: 0 20px;
+}
+
+/* --- Section gauche --- */
+.profile-left {
+    flex: 1;
+    text-align: center;
+}
+
+.photo-section {
+    background: var(--blanc);
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+}
+
+#profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--bleu-clair); /* Bordure Bleu Roi */
+    margin-bottom: 20px;
+    background-color: #e9f0f5; /* Fond par dÃ©faut si pas d'image */
+}
+
+.user-role {
+    background: var(--blanc);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    font-size: 16px;
+}
+
+/* Petit badge stylisÃ© pour le rÃ´le */
+.badge {
+    background-color: rgba(0, 80, 158, 0.1); /* Bleu Roi transparent */
+    color: var(--bleu-clair);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* --- Section droite --- */
+.profile-right {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+/* Cartes */
+.card {
+    background: var(--blanc);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: var(--bleu-principal); /* Titres en Bleu Marine */
+    font-size: 22px;
+    border-bottom: 2px solid var(--fond-gris);
+    padding-bottom: 10px;
+}
+
+/* Informations personnelles */
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--bordure);
+    font-size: 15px;
+}
+
+.info-row:last-child {
+    border-bottom: none;
+}
+
+.info-row span {
+    color: #666;
+}
+
+.info-row strong {
+    color: var(--texte-sombre);
+}
+
+/* ==========================================================================
+   5. FORMULAIRES ET BOUTONS
+   ========================================================================== */
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid var(--bordure);
+    font-size: 15px;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--bleu-clair);
+}
+
+.btn {
+    padding: 12px;
+    width: 100%;
+    background: var(--bleu-clair); /* Fond Bleu Roi */
+    color: var(--blanc);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: var(--bleu-principal); /* Bleu Marine au survol */
+}
+
+/* Variante de bouton (Optionnel, pour diffÃ©rencier l'enregistrement et la sÃ©curitÃ©) */
+.btn-secondary {
+    background-color: var(--bleu-principal);
+}
+.btn-secondary:hover {
+    background-color: var(--accent-color); /* Devient orange au survol */
+}
+
+/* ==========================================================================
+   6. RESPONSIVE DESIGN
+   ========================================================================== */
+@media(max-width: 768px) {
+    .profile-content {
+        flex-direction: column;
+    }
+    .profile-left {
+        margin-bottom: 10px;
+    }
+}
+/* --- MISE EN PAGE GLOBALE --- */
+#page-manage-grade {
+    background: #f8fafc; /* Gris très léger pour faire ressortir les cartes blanches */
+    color: #1e293b;
+}
+
+#grade-main {
+    max-width: 900px; /* Largeur optimale pour la lecture verticale */
+    margin: 0 auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Espace constant entre les blocs */
+}
+
+/* --- TITRE --- */
+#page-title {
+    font-size: 1.8rem;
+    color: #0f172a;
+    font-weight: 800;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+/* --- CARTES ET SECTIONS --- */
+#info-teacher-module, 
+#grade-form-container, 
+#history-section {
+    background: white;
+    border-radius: 16px; /* Arrondi plus moderne */
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+    padding: 24px;
+}
+
+/* --- TRANSFORMATION DU TABLEAU EN LISTE DE CARTES --- */
+#grades-table {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 100%;
+}
+
+/* Masquer l'en-tête */
+#grades-table thead {
+    display: none;
+}
+
+/* Chaque ligne devient une carte verticale autonome */
+#grades-table tr {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Deux colonnes pour les infos */
+    gap: 12px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    transition: all 0.2s ease-in-out;
+    position: relative;
+}
+
+#grades-table tr:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+    transform: scale(1.01);
+}
+
+/* Chaque cellule devient un bloc Info */
+#grades-table td {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    border: none !important;
+    text-align: left;
+    font-size: 0.95rem;
+}
+
+/* Libellé au-dessus de la valeur */
+#grades-table td::before {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #94a3b8;
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+/* Mapping des labels (à ajuster selon tes colonnes) */
+#grades-table td:nth-child(1)::before { content: "Étudiant"; }
+#grades-table td:nth-child(2)::before { content: "Note / 20"; }
+#grades-table td:nth-child(3)::before { content: "Date"; }
+#grades-table td:nth-child(4)::before { content: "Remarque"; }
+
+/* La cellule des boutons prend toute la largeur en bas */
+#grades-table td:last-child {
+    grid-column: span 2;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #f1f5f9 !important;
+}
+
+#grades-table td:last-child::before { display: none; }
+
+/* --- BOUTONS --- */
+.btn {
+    font-weight: 600;
+    border-radius: 8px;
+    transition: 0.2s;
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#btn-save { background: #2563eb; color: white; }
+#btn-save:hover { background: #1d4ed8; }
+
+.delete {
+    background: #fee2e2;
+    color: #ef4444;
+}
+.delete:hover { background: #ef4444; color: white; }
+
+/* Responsive : sur mobile, on passe à une seule colonne */
+@media (max-width: 600px) {
+    #grades-table tr {
+        grid-template-columns: 1fr;
+    }
+    #grades-table td:last-child {
+        grid-column: span 1;
+        justify-content: stretch;
+    }
+}
+/* Dropdown menu */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown a {
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #1e293b;
+    min-width: 180px;
+    border-radius: 5px;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.dropdown-content a:hover {
+    background-color: #334155;
+}
+
+/* Affichage au hover */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
